@@ -1,3 +1,7 @@
+## 1.0.5 - WoW 12.1.7 Compatibility
+
+- Updated compatibility for WoW 12.1.7.
+
 ## 1.0.4 - WoW 12.1.5 Compatibility
 
 - Updated compatibility for WoW 12.1.5.
